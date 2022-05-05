@@ -1,4 +1,4 @@
-
+![Aseptic Processing](https://www.canva.com/design/DAE_0zo2p3Q/HcG0tSXekIvyPED8Ohu3Dg/view?utm_content=DAE_0zo2p3Q&utm_campaign=designshare&utm_medium=link&utm_source=homepage_design_menu)
 [Aseptic Processing Overview](https://wizbytes.global/pharma-aseptic-processing-and-its-maintenance/)is a manufacturing technology that allows for the production of bacteria-free products without the use of terminal sterilization processes. As exposed to the extreme conditions of terminal sterilization, many items deteriorate and become ineffective. Such things can be made using an aseptic method in a sterile setting, ensuring that they remain effective while also being safe to inject into patients.
 
 # Pharma Aseptic Processing Maintenance
