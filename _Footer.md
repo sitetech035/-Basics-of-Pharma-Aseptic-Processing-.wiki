@@ -1,0 +1,1 @@
+[Pharmaceutical Aseptic Virtual Forum](https://wizbytes.global/difference-between-aseptic-and-sterile-conditions/)
