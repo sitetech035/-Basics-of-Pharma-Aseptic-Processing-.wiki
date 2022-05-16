@@ -2,7 +2,7 @@ An aseptic approach is utilized to perform a process in such a way that the dang
 
 Example-:a urinary catheter, or a sensitive bodily location like the bladder or a wound.
 
-When should Aseptic Techniques be Used?
+# When should Aseptic Techniques be Used?
 The following are some examples of when an (Pharma Aseptic Processing )aseptic procedure should be employed, but this list is by no means complete.
 
 When an intrusive device is inserted,
@@ -13,7 +13,7 @@ Burns
 Wound closure
 IUCD implantation through the vaginal canal
 If the patient is immunocompromised, diabetic, or has a significant infection risk,
-Who Should Undertake an Aseptic Techniques
+## Who Should Undertake an Aseptic Techniques
 Only aseptically educated and competent personnel should do this surgery. Following the principles of Quantum Pharma aseptic outlined below is critical for preventing infection spread in any environment. It is the responsibility of each member of staff performing an aseptic technique to comprehend the meaning of these principles and to apply them in their daily work.
 Peer audits are a useful way to keep track of proficiency, and a record of training and audits should be kept.
 Colds, sore throats, and septic lesions should not be present in staff performing an aseptic approach.
