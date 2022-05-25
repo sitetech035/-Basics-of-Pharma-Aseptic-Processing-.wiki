@@ -14,5 +14,5 @@ The top eight pharma health tech technologies that will reshape the Industry are
 * Bioprinting
 * IN SILICO-Testing
 * Real-World Data
-**Conclusion**
+### ## **Conclusion**
 With the help of[ Blockchain Technology in the Pharma industry,](https://wizbytes.global/top-five-blockchain-solutions-pharma-industry/) research and development can be accelerated, personalized items created, and fresh methods tested. Finally, these technologies improve the effectiveness and efficiency of healthcare while also changing the experience of patients and providers.
